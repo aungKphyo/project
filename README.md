@@ -44,7 +44,7 @@ git clone https://github.com/aungKphyo/project.git
 1. Put the folder in your PHP server's web root (e.g. XAMPP `htdocs/`).
 2. Create a MySQL database named `anyarthar`.
 3. Update the MySQL credentials in `db.php` to match your local setup.
-4. Start Apache and MySQL, then open http://localhost/project/
+4. Start Apache and MySQL, then open http://localhost/snack-shop
 
 ## Author
 
